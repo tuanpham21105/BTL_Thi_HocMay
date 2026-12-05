@@ -1,0 +1,1214 @@
+{
+    "class_labels": [
+        "acc",
+        "good",
+        "unacc",
+        "vgood"
+    ],
+    "attributes": [
+        "buying",
+        "maint",
+        "doors",
+        "persons",
+        "lug_boot",
+        "safety",
+        "price",
+        "comfort"
+    ],
+    "attributes_values": {
+        "buying": [
+            "high",
+            "low",
+            "med",
+            "vhigh"
+        ],
+        "maint": [
+            "high",
+            "low",
+            "med",
+            "vhigh"
+        ],
+        "doors": [
+            "2",
+            "3",
+            "4",
+            "5more"
+        ],
+        "persons": [
+            "2",
+            "4",
+            "more"
+        ],
+        "lug_boot": [
+            "big",
+            "med",
+            "small"
+        ],
+        "safety": [
+            "high",
+            "low",
+            "med"
+        ],
+        "price": [
+            "high",
+            "low",
+            "med"
+        ],
+        "comfort": [
+            "high",
+            "low",
+            "med"
+        ]
+    },
+    "tree": {
+        "is_leaf": false,
+        "node_attribute": "safety",
+        "majority_class": "unacc",
+        "branches": {
+            "high": {
+                "is_leaf": false,
+                "node_attribute": "price",
+                "majority_class": "unacc",
+                "branches": {
+                    "high": {
+                        "is_leaf": true,
+                        "class_label": "unacc"
+                    },
+                    "low": {
+                        "is_leaf": false,
+                        "node_attribute": "persons",
+                        "majority_class": "vgood",
+                        "branches": {
+                            "2": {
+                                "is_leaf": true,
+                                "class_label": "unacc"
+                            },
+                            "4": {
+                                "is_leaf": false,
+                                "node_attribute": "lug_boot",
+                                "majority_class": "vgood",
+                                "branches": {
+                                    "big": {
+                                        "is_leaf": true,
+                                        "class_label": "vgood"
+                                    },
+                                    "med": {
+                                        "is_leaf": false,
+                                        "node_attribute": "doors",
+                                        "majority_class": "good",
+                                        "branches": {
+                                            "2": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            },
+                                            "3": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            },
+                                            "4": {
+                                                "is_leaf": true,
+                                                "class_label": "vgood"
+                                            },
+                                            "5more": {
+                                                "is_leaf": true,
+                                                "class_label": "vgood"
+                                            }
+                                        }
+                                    },
+                                    "small": {
+                                        "is_leaf": true,
+                                        "class_label": "good"
+                                    }
+                                }
+                            },
+                            "more": {
+                                "is_leaf": false,
+                                "node_attribute": "lug_boot",
+                                "majority_class": "vgood",
+                                "branches": {
+                                    "big": {
+                                        "is_leaf": true,
+                                        "class_label": "vgood"
+                                    },
+                                    "med": {
+                                        "is_leaf": false,
+                                        "node_attribute": "doors",
+                                        "majority_class": "vgood",
+                                        "branches": {
+                                            "2": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            },
+                                            "3": {
+                                                "is_leaf": true,
+                                                "class_label": "vgood"
+                                            },
+                                            "4": {
+                                                "is_leaf": true,
+                                                "class_label": "vgood"
+                                            },
+                                            "5more": {
+                                                "is_leaf": true,
+                                                "class_label": "vgood"
+                                            }
+                                        }
+                                    },
+                                    "small": {
+                                        "is_leaf": false,
+                                        "node_attribute": "doors",
+                                        "majority_class": "good",
+                                        "branches": {
+                                            "2": {
+                                                "is_leaf": true,
+                                                "class_label": "unacc"
+                                            },
+                                            "3": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            },
+                                            "4": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            },
+                                            "5more": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "med": {
+                        "is_leaf": false,
+                        "node_attribute": "persons",
+                        "majority_class": "acc",
+                        "branches": {
+                            "2": {
+                                "is_leaf": true,
+                                "class_label": "unacc"
+                            },
+                            "4": {
+                                "is_leaf": false,
+                                "node_attribute": "buying",
+                                "majority_class": "acc",
+                                "branches": {
+                                    "high": {
+                                        "is_leaf": true,
+                                        "class_label": "acc"
+                                    },
+                                    "low": {
+                                        "is_leaf": false,
+                                        "node_attribute": "maint",
+                                        "majority_class": "acc",
+                                        "branches": {
+                                            "high": {
+                                                "is_leaf": false,
+                                                "node_attribute": "lug_boot",
+                                                "majority_class": "vgood",
+                                                "branches": {
+                                                    "big": {
+                                                        "is_leaf": true,
+                                                        "class_label": "vgood"
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "doors",
+                                                        "majority_class": "vgood",
+                                                        "branches": {
+                                                            "2": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "3": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "4": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "5more": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            }
+                                                        }
+                                                    },
+                                                    "small": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    }
+                                                }
+                                            },
+                                            "low": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "med": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "vhigh": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            }
+                                        }
+                                    },
+                                    "med": {
+                                        "is_leaf": false,
+                                        "node_attribute": "maint",
+                                        "majority_class": "acc",
+                                        "branches": {
+                                            "high": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "low": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "med": {
+                                                "is_leaf": false,
+                                                "node_attribute": "lug_boot",
+                                                "majority_class": "vgood",
+                                                "branches": {
+                                                    "big": {
+                                                        "is_leaf": true,
+                                                        "class_label": "vgood"
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "doors",
+                                                        "majority_class": "acc",
+                                                        "branches": {
+                                                            "2": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "3": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "4": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "5more": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "small": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    }
+                                                }
+                                            },
+                                            "vhigh": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            }
+                                        }
+                                    },
+                                    "vhigh": {
+                                        "is_leaf": true,
+                                        "class_label": "acc"
+                                    }
+                                }
+                            },
+                            "more": {
+                                "is_leaf": false,
+                                "node_attribute": "doors",
+                                "majority_class": "acc",
+                                "branches": {
+                                    "2": {
+                                        "is_leaf": false,
+                                        "node_attribute": "lug_boot",
+                                        "majority_class": "acc",
+                                        "branches": {
+                                            "big": {
+                                                "is_leaf": false,
+                                                "node_attribute": "buying",
+                                                "majority_class": "acc",
+                                                "branches": {
+                                                    "high": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "low": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "maint",
+                                                        "majority_class": "acc",
+                                                        "branches": {
+                                                            "high": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "low": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "vhigh": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "maint",
+                                                        "majority_class": "acc",
+                                                        "branches": {
+                                                            "high": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "low": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "vhigh": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "vhigh": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    }
+                                                }
+                                            },
+                                            "med": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "small": {
+                                                "is_leaf": true,
+                                                "class_label": "unacc"
+                                            }
+                                        }
+                                    },
+                                    "3": {
+                                        "is_leaf": false,
+                                        "node_attribute": "buying",
+                                        "majority_class": "acc",
+                                        "branches": {
+                                            "high": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "low": {
+                                                "is_leaf": false,
+                                                "node_attribute": "lug_boot",
+                                                "majority_class": "acc",
+                                                "branches": {
+                                                    "big": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "maint",
+                                                        "majority_class": "acc",
+                                                        "branches": {
+                                                            "high": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "low": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "vhigh": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": true,
+                                                        "class_label": "vgood"
+                                                    },
+                                                    "small": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    }
+                                                }
+                                            },
+                                            "med": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "vhigh": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            }
+                                        }
+                                    },
+                                    "4": {
+                                        "is_leaf": false,
+                                        "node_attribute": "maint",
+                                        "majority_class": "acc",
+                                        "branches": {
+                                            "high": {
+                                                "is_leaf": false,
+                                                "node_attribute": "buying",
+                                                "majority_class": "acc",
+                                                "branches": {
+                                                    "high": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "low": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "lug_boot",
+                                                        "majority_class": "vgood",
+                                                        "branches": {
+                                                            "big": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "small": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "vhigh": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    }
+                                                }
+                                            },
+                                            "low": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "med": {
+                                                "is_leaf": false,
+                                                "node_attribute": "buying",
+                                                "majority_class": "acc",
+                                                "branches": {
+                                                    "high": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "low": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "lug_boot",
+                                                        "majority_class": "acc",
+                                                        "branches": {
+                                                            "big": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "small": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "vhigh": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    }
+                                                }
+                                            },
+                                            "vhigh": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            }
+                                        }
+                                    },
+                                    "5more": {
+                                        "is_leaf": false,
+                                        "node_attribute": "buying",
+                                        "majority_class": "acc",
+                                        "branches": {
+                                            "high": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "low": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "med": {
+                                                "is_leaf": false,
+                                                "node_attribute": "maint",
+                                                "majority_class": "acc",
+                                                "branches": {
+                                                    "high": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "low": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "lug_boot",
+                                                        "majority_class": "vgood",
+                                                        "branches": {
+                                                            "big": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": true,
+                                                                "class_label": "vgood"
+                                                            },
+                                                            "small": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "vhigh": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    }
+                                                }
+                                            },
+                                            "vhigh": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            },
+            "low": {
+                "is_leaf": true,
+                "class_label": "unacc"
+            },
+            "med": {
+                "is_leaf": false,
+                "node_attribute": "price",
+                "majority_class": "unacc",
+                "branches": {
+                    "high": {
+                        "is_leaf": true,
+                        "class_label": "unacc"
+                    },
+                    "low": {
+                        "is_leaf": false,
+                        "node_attribute": "persons",
+                        "majority_class": "good",
+                        "branches": {
+                            "2": {
+                                "is_leaf": true,
+                                "class_label": "unacc"
+                            },
+                            "4": {
+                                "is_leaf": false,
+                                "node_attribute": "lug_boot",
+                                "majority_class": "good",
+                                "branches": {
+                                    "big": {
+                                        "is_leaf": true,
+                                        "class_label": "good"
+                                    },
+                                    "med": {
+                                        "is_leaf": false,
+                                        "node_attribute": "doors",
+                                        "majority_class": "good",
+                                        "branches": {
+                                            "2": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "3": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "4": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            },
+                                            "5more": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            }
+                                        }
+                                    },
+                                    "small": {
+                                        "is_leaf": true,
+                                        "class_label": "acc"
+                                    }
+                                }
+                            },
+                            "more": {
+                                "is_leaf": false,
+                                "node_attribute": "lug_boot",
+                                "majority_class": "good",
+                                "branches": {
+                                    "big": {
+                                        "is_leaf": true,
+                                        "class_label": "good"
+                                    },
+                                    "med": {
+                                        "is_leaf": false,
+                                        "node_attribute": "doors",
+                                        "majority_class": "good",
+                                        "branches": {
+                                            "2": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "3": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            },
+                                            "4": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            },
+                                            "5more": {
+                                                "is_leaf": true,
+                                                "class_label": "good"
+                                            }
+                                        }
+                                    },
+                                    "small": {
+                                        "is_leaf": false,
+                                        "node_attribute": "doors",
+                                        "majority_class": "acc",
+                                        "branches": {
+                                            "2": {
+                                                "is_leaf": true,
+                                                "class_label": "unacc"
+                                            },
+                                            "3": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "4": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "5more": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    },
+                    "med": {
+                        "is_leaf": false,
+                        "node_attribute": "comfort",
+                        "majority_class": "unacc",
+                        "branches": {
+                            "high": {
+                                "is_leaf": true,
+                                "class_label": "acc"
+                            },
+                            "low": {
+                                "is_leaf": false,
+                                "node_attribute": "persons",
+                                "majority_class": "unacc",
+                                "branches": {
+                                    "2": {
+                                        "is_leaf": true,
+                                        "class_label": "unacc"
+                                    },
+                                    "4": {
+                                        "is_leaf": false,
+                                        "node_attribute": "buying",
+                                        "majority_class": "unacc",
+                                        "branches": {
+                                            "high": {
+                                                "is_leaf": true,
+                                                "class_label": "unacc"
+                                            },
+                                            "low": {
+                                                "is_leaf": false,
+                                                "node_attribute": "maint",
+                                                "majority_class": "acc",
+                                                "branches": {
+                                                    "high": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "low": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "vhigh": {
+                                                        "is_leaf": true,
+                                                        "class_label": "unacc"
+                                                    }
+                                                }
+                                            },
+                                            "med": {
+                                                "is_leaf": false,
+                                                "node_attribute": "maint",
+                                                "majority_class": "unacc",
+                                                "branches": {
+                                                    "high": {
+                                                        "is_leaf": true,
+                                                        "class_label": "unacc"
+                                                    },
+                                                    "low": {
+                                                        "is_leaf": true,
+                                                        "class_label": "unacc"
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "vhigh": {
+                                                        "is_leaf": true,
+                                                        "class_label": "unacc"
+                                                    }
+                                                }
+                                            },
+                                            "vhigh": {
+                                                "is_leaf": true,
+                                                "class_label": "unacc"
+                                            }
+                                        }
+                                    },
+                                    "more": {
+                                        "is_leaf": true,
+                                        "class_label": "unacc"
+                                    }
+                                }
+                            },
+                            "med": {
+                                "is_leaf": false,
+                                "node_attribute": "persons",
+                                "majority_class": "unacc",
+                                "branches": {
+                                    "2": {
+                                        "is_leaf": true,
+                                        "class_label": "unacc"
+                                    },
+                                    "4": {
+                                        "is_leaf": false,
+                                        "node_attribute": "lug_boot",
+                                        "majority_class": "acc",
+                                        "branches": {
+                                            "big": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "med": {
+                                                "is_leaf": false,
+                                                "node_attribute": "doors",
+                                                "majority_class": "acc",
+                                                "branches": {
+                                                    "2": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "buying",
+                                                        "majority_class": "unacc",
+                                                        "branches": {
+                                                            "high": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "low": {
+                                                                "is_leaf": false,
+                                                                "node_attribute": "maint",
+                                                                "majority_class": "acc",
+                                                                "branches": {
+                                                                    "high": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "low": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "med": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "vhigh": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "unacc"
+                                                                    }
+                                                                }
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": false,
+                                                                "node_attribute": "maint",
+                                                                "majority_class": "acc",
+                                                                "branches": {
+                                                                    "high": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "low": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "med": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "vhigh": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "unacc"
+                                                                    }
+                                                                }
+                                                            },
+                                                            "vhigh": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "3": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "buying",
+                                                        "majority_class": "unacc",
+                                                        "branches": {
+                                                            "high": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "low": {
+                                                                "is_leaf": false,
+                                                                "node_attribute": "maint",
+                                                                "majority_class": "acc",
+                                                                "branches": {
+                                                                    "high": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "low": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "med": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "vhigh": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "unacc"
+                                                                    }
+                                                                }
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": false,
+                                                                "node_attribute": "maint",
+                                                                "majority_class": "acc",
+                                                                "branches": {
+                                                                    "high": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "unacc"
+                                                                    },
+                                                                    "low": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "med": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "vhigh": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    }
+                                                                }
+                                                            },
+                                                            "vhigh": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "4": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "5more": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    }
+                                                }
+                                            },
+                                            "small": {
+                                                "is_leaf": false,
+                                                "node_attribute": "buying",
+                                                "majority_class": "unacc",
+                                                "branches": {
+                                                    "high": {
+                                                        "is_leaf": true,
+                                                        "class_label": "unacc"
+                                                    },
+                                                    "low": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "maint",
+                                                        "majority_class": "unacc",
+                                                        "branches": {
+                                                            "high": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "low": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "vhigh": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "maint",
+                                                        "majority_class": "unacc",
+                                                        "branches": {
+                                                            "high": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "low": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "vhigh": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "vhigh": {
+                                                        "is_leaf": true,
+                                                        "class_label": "unacc"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    },
+                                    "more": {
+                                        "is_leaf": false,
+                                        "node_attribute": "lug_boot",
+                                        "majority_class": "unacc",
+                                        "branches": {
+                                            "big": {
+                                                "is_leaf": true,
+                                                "class_label": "acc"
+                                            },
+                                            "med": {
+                                                "is_leaf": false,
+                                                "node_attribute": "doors",
+                                                "majority_class": "acc",
+                                                "branches": {
+                                                    "2": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "buying",
+                                                        "majority_class": "unacc",
+                                                        "branches": {
+                                                            "high": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "low": {
+                                                                "is_leaf": false,
+                                                                "node_attribute": "maint",
+                                                                "majority_class": "acc",
+                                                                "branches": {
+                                                                    "high": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "low": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "med": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "vhigh": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "unacc"
+                                                                    }
+                                                                }
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": false,
+                                                                "node_attribute": "maint",
+                                                                "majority_class": "acc",
+                                                                "branches": {
+                                                                    "high": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "low": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "med": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "vhigh": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "unacc"
+                                                                    }
+                                                                }
+                                                            },
+                                                            "vhigh": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "3": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "4": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    },
+                                                    "5more": {
+                                                        "is_leaf": true,
+                                                        "class_label": "acc"
+                                                    }
+                                                }
+                                            },
+                                            "small": {
+                                                "is_leaf": false,
+                                                "node_attribute": "buying",
+                                                "majority_class": "unacc",
+                                                "branches": {
+                                                    "high": {
+                                                        "is_leaf": true,
+                                                        "class_label": "unacc"
+                                                    },
+                                                    "low": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "maint",
+                                                        "majority_class": "unacc",
+                                                        "branches": {
+                                                            "high": {
+                                                                "is_leaf": false,
+                                                                "node_attribute": "doors",
+                                                                "majority_class": "acc",
+                                                                "branches": {
+                                                                    "2": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "unacc"
+                                                                    },
+                                                                    "3": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "4": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    },
+                                                                    "5more": {
+                                                                        "is_leaf": true,
+                                                                        "class_label": "acc"
+                                                                    }
+                                                                }
+                                                            },
+                                                            "low": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "med": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "vhigh": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "med": {
+                                                        "is_leaf": false,
+                                                        "node_attribute": "doors",
+                                                        "majority_class": "acc",
+                                                        "branches": {
+                                                            "2": {
+                                                                "is_leaf": true,
+                                                                "class_label": "unacc"
+                                                            },
+                                                            "3": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "4": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            },
+                                                            "5more": {
+                                                                "is_leaf": true,
+                                                                "class_label": "acc"
+                                                            }
+                                                        }
+                                                    },
+                                                    "vhigh": {
+                                                        "is_leaf": true,
+                                                        "class_label": "unacc"
+                                                    }
+                                                }
+                                            }
+                                        }
+                                    }
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+        }
+    }
+}
